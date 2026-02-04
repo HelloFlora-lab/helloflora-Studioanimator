@@ -1,0 +1,7 @@
+{
+  "name": "HelloFlora Studio Animator",
+  "description": "Animate your floral arrangements with the power of Veo 3.1. Upload a photo and watch as it comes to life with natural movements.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
